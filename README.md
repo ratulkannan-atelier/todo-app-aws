@@ -1,4 +1,4 @@
-# Todo App — AWS Architecture Project
+# Todo App | AWS Architecture Project
 
 A cloud architecture project demonstrating how to deploy a stateless web application on AWS using EC2, Application Load Balancer, and RDS. The focus is on designing a scalable, production-ready infrastructure — the todo API serves as the application to deploy.
 
